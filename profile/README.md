@@ -71,7 +71,7 @@ The VODAN FDP team develops, deploys and troubleshoots FAIR Data Points for the 
 3. Add TLS certificates, for example from Let's Encrypt, at the path given in `docker-compose.yml`.
 4. Run `docker compose up -d` from the `src/` directory.
 
-**Running instances:** [fairdp.colo.ba.be](https://fairdp.colo.ba.be) · [fdp.tangaza.ac.ke](https://fdp.tangaza.ac.ke)
+**Running instances:** [EEPA FDP](https://fairdp.colo.ba.be) · [Tangaza University FDP](https://fdp.tangaza.ac.ke) · [Equator University FDP](https://fdp.equsat.ac.ug) · [Mekelle University FDP](https://fdp.mu.edu.et)
 
 **Current work:** the team has extracted all 60 official metadata fields across the four FDP layers (FDP, catalog, dataset and distribution) into a versioned `rules.json`, with a baseline audit of live FDP metadata. A read-only validation API is planned next.
 
