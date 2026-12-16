@@ -3,7 +3,6 @@
 <p align="center">
 <a href="#apps">Apps</a> &nbsp;•&nbsp;
 <a href="https://www.eepa.be//wp-content/uploads/2026/06/A-guide-to-FAIR-data-stewardship-for-health-and-humanitarian-applications_June-2026.pdf">Training manual</a> &nbsp;•&nbsp;
-<a href="#fair-data-sphere">FAIR Data Sphere</a> &nbsp;•&nbsp;
 <a href="#fair-data-point">FAIR Data Point</a> &nbsp;•&nbsp;
 <a href="https://github.com/VODAN-Development/HDS-Common-Data-Model">Common Data Model</a> &nbsp;•&nbsp;
 <a href="https://github.com/VODAN-Development/Application-Integration">Integration</a>
