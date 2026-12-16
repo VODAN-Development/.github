@@ -3,6 +3,7 @@
 <p align="center">
 <a href="#apps">Apps</a> &nbsp;•&nbsp;
 <a href="https://www.eepa.be//wp-content/uploads/2026/06/A-guide-to-FAIR-data-stewardship-for-health-and-humanitarian-applications_June-2026.pdf">Training manual</a> &nbsp;•&nbsp;
+<a href="#fair-data-sphere">FAIR Data Sphere</a> &nbsp;•&nbsp;
 <a href="#fair-data-point">FAIR Data Point</a> &nbsp;•&nbsp;
 <a href="https://github.com/VODAN-Development/HDS-Common-Data-Model">Common Data Model</a> &nbsp;•&nbsp;
 <a href="https://github.com/VODAN-Development/Application-Integration">Integration</a>
@@ -57,6 +58,14 @@ Researchers upload a spreadsheet and confirm which columns hold the incident dat
 [Repository →](https://github.com/VODAN-Development/Thinx)
 
 </details>
+
+<h2 id="fair-data-sphere">FAIR Data Sphere</h2>
+
+<a href="https://app.fairdatasphere.com/"><img src="assets/fair-data-sphere.svg" alt="FAIR Data Sphere: create, manage, and analyze situation reports for incidents and events" width="100%"></a>
+
+Create, manage, and analyze situation reports for incidents and events.
+
+[Open FAIR Data Sphere →](https://app.fairdatasphere.com/)
 
 <h2 id="fair-data-point">FAIR Data Point</h2>
 
